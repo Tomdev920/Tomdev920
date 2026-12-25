@@ -11,6 +11,9 @@
 ### خطاف (Tom Downloader)
 تطبيق أندرويد لتحميل الفيديوهات من المنصات المختلفة. السورس هيتنشر قريبًا.
 
+### [TomBuild APK](https://tomdev920.github.io/apk-forge-web/)
+أداة ويب تحوّل صفحة HTML أو مشروع Flutter لملف APK، والبناء بيتم على GitHub Actions.
+
 ## الروابط
 
 - البورتفوليو: [tom-portfolio-2ce.pages.dev](https://tom-portfolio-2ce.pages.dev/)
@@ -29,6 +32,9 @@ A native Kotlin Android app plus a web app for tracking debts with due-date remi
 
 ### Khattaf (Tom Downloader)
 An Android app for downloading videos from different platforms. Source coming soon.
+
+### [TomBuild APK](https://tomdev920.github.io/apk-forge-web/)
+A web tool that turns an HTML page or a Flutter project into an APK, built on GitHub Actions.
 
 ## Links
 
